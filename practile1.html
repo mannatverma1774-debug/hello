@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 1: Blog & Box Model</title>
+    <style>
+        /* CSS RESET to make browser defaults consistent */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #c74579;
+        }
+
+        /* 1. ID SELECTOR (Used for unique elements) */
+        #main-container {
+            width: 60%;
+            /* BOX MODEL: Margin (space outside the border) */
+            margin: 50px auto; 
+            background-color: rgb(111, 210, 108);
+            /* BOX MODEL: Border */
+            border: 5px solid #000000;
+            /* BOX MODEL: Padding (space inside the border) */
+            padding: 20px;
+        }
+
+        /* 2. CLASS SELECTOR (Used for reusable styles) */
+        .blog-title {
+            color: #1d5790;
+            text-align: center;
+            border-bottom: 2px dashed #000000;
+            padding-bottom: 10px;
+        }
+
+        /* 3. NESTED SELECTOR (Targeting 'span' inside class 'author-line') */
+        .author-line span {
+            font-weight: bold;
+            color: #000000;
+        }
+
+        .content {
+            line-height: 1.6;
+            color: #555;
+            padding: 10px;
+            background-color: #f6e039; /* Light grey background for content area */
+        }
+    </style>
+</head>
+<body>
+
+    <div id="main-container">
+        <h1 class="blog-title">Blog</h1>
+        
+        <p class="author-line">Written by: <span>Mannat</span></p>
+        
+        <div class="content">
+            <p>My blog post.  </p>
+        </div>
+    </div>
+
+</body>
+</html>
